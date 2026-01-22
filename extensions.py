@@ -16,9 +16,6 @@ jwt = JWTManager()
 def check_if_token_revoked(jwt_header, jwt_payload):
     from models.jwt_blacklist import JWTBlacklist
     return JWTBlacklist.query.filter_by(jti=jwt_payload['jti']).first() is not None
-
-
-"""
 if not firebase_admin._apps:
     try:
         cred_dict = {
@@ -39,6 +36,6 @@ if not firebase_admin._apps:
             firebase_admin.initialize_app(cred)
     except Exception as e:
         print(f"Firebase not initialized: {e}")
-"""
+
 
 bucket = None
