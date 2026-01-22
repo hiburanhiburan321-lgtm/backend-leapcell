@@ -52,3 +52,4 @@ class UserBodyMetrics(db.Model):
             "bmi_category": self.bmi_category,
             "created_at": self.created_at.isoformat()
         }
+# 1
